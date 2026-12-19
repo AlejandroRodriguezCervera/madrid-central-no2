@@ -1,0 +1,127 @@
+{
+  "window": [
+    "2014-01-01",
+    "2020-02-29"
+  ],
+  "n_donors": 18,
+  "did": {
+    "effect_pct": -14.18206182291217,
+    "ci95_pct": [
+      -18.304760972861644,
+      -9.851313238462017
+    ],
+    "no_controls_effect_pct": -17.757860815214748,
+    "fines_date_effect_pct": -12.978143677839265,
+    "placebo_p_value": 0.15789473684210525,
+    "placebo_rank": 2,
+    "n_units": 19,
+    "leave_one_out_range_pct": [
+      -15.180668493447126,
+      -13.207778002898554
+    ],
+    "phases": [
+      {
+        "phase": "Dec 2018 - mid Mar 2019 (warnings only)",
+        "effect_pct": -14.84662958693458,
+        "ci_low": -20.349116061139004,
+        "ci_high": -8.964017294891859
+      },
+      {
+        "phase": "mid Mar - Jun 2019 (fines)",
+        "effect_pct": -30.52425615671938,
+        "ci_low": -36.331412361423766,
+        "ci_high": -24.18743431254345
+      },
+      {
+        "phase": "Jul - Dec 2019",
+        "effect_pct": -5.71434662902938,
+        "ci_low": -8.67603626777114,
+        "ci_high": -2.6566076604321
+      },
+      {
+        "phase": "Jan - Feb 2020",
+        "effect_pct": -4.64801943769855,
+        "ci_low": -8.325415118608198,
+        "ci_high": -0.8231102555118669
+      }
+    ],
+    "ring": {
+      "Plaza de España": {
+        "effect_pct": -4.977063155668491,
+        "ci95_pct": [
+          -9.272280785874878,
+          -0.4785019976997134
+        ]
+      },
+      "Escuelas Aguirre": {
+        "effect_pct": -2.8726891590149424,
+        "ci95_pct": [
+          -6.523265167659095,
+          0.9204539302914829
+        ]
+      },
+      "Parque del Retiro": {
+        "effect_pct": -11.58161351427902,
+        "ci95_pct": [
+          -15.321243733586915,
+          -7.676831670245295
+        ]
+      },
+      "Méndez Álvaro": {
+        "effect_pct": -1.4954824273709055,
+        "ci95_pct": [
+          -3.53467251507444,
+          0.5868143010521987
+        ]
+      },
+      "Castellana": {
+        "effect_pct": -7.549326421696232,
+        "ci95_pct": [
+          -11.021099255385323,
+          -3.9420921863953553
+        ]
+      }
+    }
+  },
+  "synthetic_control": {
+    "effect_pct": -17.97975098043752,
+    "rmspe_pre": 0.12643666085642058,
+    "rmspe_ratio": 2.0758431671282302,
+    "p_value_rmspe_ratio": 0.10526315789473684,
+    "weights": {
+      "Plaza Elíptica": 0.442,
+      "Ramón y Cajal": 0.325,
+      "Urb. Embajada": 0.137,
+      "Ensanche de Vallecas": 0.081,
+      "Moratalaz": 0.009,
+      "Plaza Castilla": 0.006
+    }
+  },
+  "ml": {
+    "effect_pct": -16.056376386990248,
+    "effect_first_year_pct": -17.992621120598425,
+    "pre_oof_mae_log": 0.11653005278502575,
+    "pre_oof_bias_pct": -1.7690067478079594,
+    "placebo_in_time_pct": {
+      "min": 0.05491902629476235,
+      "max": 5.061457711387006,
+      "mean": 2.183319248187607
+    }
+  },
+  "diurnal": {
+    "weekend": {
+      "min_pct": -44.04676471563062,
+      "hour_of_min": 16
+    },
+    "weekday": {
+      "min_pct": -27.58556910729457,
+      "hour_of_min": 16
+    }
+  },
+  "levels_ugm3": {
+    "treated_pre": 45.90189298736666,
+    "treated_post": 39.14352481335089,
+    "donors_pre": 36.93773173221852,
+    "donors_post": 36.9033803034893
+  }
+}
