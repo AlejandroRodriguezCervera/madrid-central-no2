@@ -15,7 +15,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-dev = ["pytest>=8", "ruff>=0.5", "jupyter", "nbconvert"]
+dev = ["pytest>=8", "ruff==0.17.8", "jupyter", "nbconvert"]
 
 [build-system]
 requires = ["setuptools>=68"]
